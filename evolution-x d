@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <!-- Dileep Pal - Rhodei Maintainer --> 
+
+    <remote
+        name="dileep"
+        fetch="https://github.com/D-Dileeppal/" />
+
+    <remote
+        name="dolby"
+        fetch="https://github.com/swiitch-OFF-Lab/" />
+
+    <!-- Rhodei Device Tree -->
+    <project
+        name="android_device_motorola_rhodei"
+        path="device/motorola/rhodei"
+        remote="dileep"
+        revision="android-17" />
+
+    <!-- Dileep Rhodei Kernel -->
+    <project
+        name="android_kernel_motorola_rhodei"
+        path="kernel/motorola/rhodei"
+        remote="dileep"
+        revision="android-17" />
+
+    <!-- Sony Dolby Atmos Android 17 -->
+    <project
+        name="hardware_dolby"
+        path="hardware/dolby"
+        remote="dolby"
+        revision="sony-A17" />
+
+</manifest>
